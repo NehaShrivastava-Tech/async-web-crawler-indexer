@@ -1,7 +1,7 @@
 # async-web-crawler-indexer
 A high-performance concurrent web crawler and inverted search index built in Python using Asyncio
 
-# 🕷️ Google-Caliber Asynchronous Web Crawler & Inverted Search Indexer
+# 🕷️ Asynchronous Web Crawler & Inverted Search Indexer
 
 A high-performance, concurrent web discovery and text indexing engine built from scratch in Python. This system demonstrates advanced asynchronous I/O architectures, dynamic graph-traversal link discovery (BFS), data structure optimizations, and local database persistence layers without relying on heavy external scraping frameworks.
 
@@ -91,3 +91,4 @@ Network Fault Tolerance: The pipeline embeds custom try/except blocks around I/O
 Polite Crawling Latency Caps: Includes automated asyncio.sleep routines between fetch operations to maintain polite rate limits against external server hosts.
 
 Data Denormalization: Trade runtime storage memory space to optimize lookup velocity, reducing complex multi-document text scans down to direct key hash evaluations.
+```
